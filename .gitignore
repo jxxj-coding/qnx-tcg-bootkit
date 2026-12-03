@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+
+# Logs and boot artifacts (never commit real boot logs with host details)
+logs/
+*.log
+*.json
+!baseline.json
+*.ifs
+*.kev
+*.html
+
+# QEMU / QNX build products
+*.qcow2
+qnxvm/
+qnx800/
+
+# Editors / OS
+.DS_Store
+.idea/
+.vscode/
